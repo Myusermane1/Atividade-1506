@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Cadastro de Interesses:</h1>
+    <p>Kauê Andryous Duarte Martins</p>
+<form action="https://nic.ifrn.edu.br/aulas/atividade_03/" method="post">
+    <label for="nome">Nome:</label><br>
+    <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo">
+    <br><br>
+    <label>Qual é o seu curso?</label><br>
+    <input type="radio" id="curso1" name="curso" value="informatica">
+    <label for="curso1">Informática</label><br>
+    
+    <input type="radio" id="curso2" name="curso" value="administracao">
+    <label for="curso2">Eventos</label><br>
+    
+    <input type="radio" id="curso3" name="curso" value="engenharia">
+    <label for="curso3">Eletro Mecânica</label><br>
+<br>
+    <label>Quais assuntos são do seu interesse?</label><br>
+    <input type="checkbox" id="int1" name="interesses[]" value="programacao">
+    <label for="int1">Programação</label><br>
+    
+    <input type="checkbox" id="int2" name="interesses[]" value="esportes">
+    <label for="int2">Esportes</label><br>
+    
+    <input type="checkbox" id="int3" name="interesses[]" value="jogos">
+    <label for="int3">Jogos</label><br>
+    
+    <input type="checkbox" id="int4" name="interesses[]" value="conversar">
+    <label for="int4">Conversar</label><br>
+<br>
+    <button type="submit">Enviar Respostas</button>
+</form>
+</body>
+</html>
